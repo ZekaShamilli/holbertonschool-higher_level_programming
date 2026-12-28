@@ -6,10 +6,10 @@ if number < 0:
     if int(number1[-1]) < 6 and int(number1[-1]) != 0:
         print(f"Last digit of {number} is -{number1[-1]} and is less than 6 and not 0")
     if int(number1[-1]) > 6 and int(number1[-1]) != 0:
-        print(f"Last digit of {number} is -{number1[-1]} and is greater than 5 and not 0")
+        print(f"Last digit of {number} is -{number1[-1]} and is greater than 5")
 
 if number > 0:
     if int(number1[-1]) < 6 and int(number1[-1]) != 0:
         print(f"Last digit of {number} is {number1[-1]} and is less than 6 and not 0")
     if int(number1[-1]) > 6 and int(number1[-1]) != 0:
-        print(f"Last digit of {number} is {number1[-1]} and is greater than 5 and not 0")
+        print(f"Last digit of {number} is {number1[-1]} and is greater than 5")
